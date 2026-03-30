@@ -1,4 +1,4 @@
-This project uses .wad texture files found on [quaddicted.com](https://www.quaddicted.com/files/wads/).
+This project uses .wad texture files hosted on [quaddicted.com](https://www.quaddicted.com/files/wads/).
 
 ## Individual Downloads
 - **Htic2** ( [Download](https://www.quaddicted.com/files/wads/htic2.zip) )
