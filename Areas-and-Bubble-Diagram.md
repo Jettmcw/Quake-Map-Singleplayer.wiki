@@ -1,1 +1,14 @@
-Not yet written.
+Multiple distinct areas with their own narrative and gameplay purposes have been created to fit the Atlantis/Sewer theme.
+
+# The Chasm's Mouth
+## Narrative
+This part of town has become isolated by its torrential storms and rockslides, where the ocean's begun to flood into the ancient chasm. The player is trapped and can only travel down, following the flow of the water as they only see rubble from above.
+## Gameplay
+As the start of the level, it's fully safe, with no enemies.
+
+# The First Pool
+## Narrative
+
+# Bubble Diagram
+<img width="724" height="805" alt="image" src="https://github.com/user-attachments/assets/6430deb1-5886-46ca-bc0a-0bbea1205c02" />
+
