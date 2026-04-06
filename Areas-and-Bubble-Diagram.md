@@ -10,7 +10,7 @@ As the start of the level, it's fully safe, with no enemies.
 ## Narrative
 The player takes the first plunge, and is surrounded by enemies, and must fight for survival or for escape. They can take the path under the water, searching for a pocket of air amidst all the flooding, or they can decide to scale the sewers for any signs of survival up above. A great gate, locked shut with two holes, seems connected to another ancient building, but it has no easy entrances. The pool is surrounded by craggly rocky shores.
 ## Gameplay
-A combat encounter with a swarm of melee enemies that the player must evade or escape.
+A combat encounter with a swarm of melee enemies on the ledges, and aquatic enemies in the pool, that the player must evade or escape.
 
 # Town's Sewer
 ## Narrative
@@ -24,8 +24,12 @@ The player has completed their journey through the sewers, and has ascended to a
 ## Gameplay
 A safe transitional area with equipment, but the bridge to the ancient building becomes a one-way path of pain with projectile enemies.
 
+# Air Pocket
+## Narrative
+The player has swum deep underground through the first pool, and found a pocket of air where refuge may be taken. Some supplies have been left. Another pool follows, leading deeper, towards the ancient shrine.
+## Gameplay
+A safe transitional area, but the water path with towards the ancient shrine contains some aquatic enemies.
 
 # Bubble Diagram
 <img width="749" height="784" alt="image" src="https://github.com/user-attachments/assets/f4c0ec63-a0db-4576-9b2c-2e8b3121baee" />
-
 
