@@ -18,6 +18,14 @@ The player escapes the chaos of the first pool and finds themself in a network o
 ## Gameplay
 A narrow area with projectile enemies that bounce around corners and walls.
 
+# Last Standing Home
+## Narrative
+The player has completed their journey through the sewers, and has ascended to a connection point, where one home seems to have survived the in wreckage so far. The player can look outside of the windows and see the devastation that'd been wrought. Another hole in this building bridges the player to the ancient shrine -- is it possible this home withstood the wreckage because of some sinister connection?
+## Gameplay
+A safe transitional area with equipment, but the bridge to the ancient building becomes a one-way path of pain with projectile enemies.
+
+
 # Bubble Diagram
-<img width="724" height="805" alt="image" src="https://github.com/user-attachments/assets/6430deb1-5886-46ca-bc0a-0bbea1205c02" />
+<img width="749" height="784" alt="image" src="https://github.com/user-attachments/assets/f4c0ec63-a0db-4576-9b2c-2e8b3121baee" />
+
 
