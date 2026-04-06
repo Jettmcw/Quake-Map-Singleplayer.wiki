@@ -11,6 +11,8 @@ The theming was initially inspired by these .wad texture files, credited [here](
 
 This map will be heavily water-oriented, themed to be a cross between Atlantis and sewers.
 
+I want the player to feel clever as they uncover new connections as these sewer systems open.
+
 I've answered these questions to gain a further understanding of my level's theme:
 1. _**Where is this place in the world?**_ This place sits next to the ocean, and it delves deep into the earth with its sewers into an ancient chasm.
 2. **_What happened here recently?_** The walls and dams have begun to shatter and flood, giving rise to ancient evils.
