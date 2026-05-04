@@ -10,4 +10,9 @@ This week, three playtesters took a crack at the level and filled out a survey. 
 
 ## Key Takeaways
 
+- The new introductory section grounds the player, and prepares them to use the water gates in the Sewer area.
+- Enemies can target the player prematurely, they may need to be moved back.
+- The "sewer" theme remains communicated incredibly clearly.
+- There were no longer any complaints about maneuvering in the water.
+
 ## Iteration Ideas
