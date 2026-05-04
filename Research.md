@@ -14,3 +14,7 @@ I've found some real-world pictures of sewer systems; one way to handle lighting
 <img width="320" height="200" alt="image" src="https://github.com/user-attachments/assets/92d80566-2e10-48bd-8522-15e9a35ddf77" />
 
 I've attached a picture of the sewers from Half Life Alyx, to get a sense of how moody lighting might work in the sewers. I pulled a screenshot of Atlantis from Assassin's Creed Odyssey for a sense of what details & shapes I might want to use for the ancient city. I also found an underwater scene from Bioshock for a more modern sense of an underwater civilization.
+
+## Image Breakdown
+
+<img width="1350" height="790" alt="Draw Over" src="https://github.com/user-attachments/assets/1acf167e-6fcb-41b1-bc8c-f9e23bd2620c" />
