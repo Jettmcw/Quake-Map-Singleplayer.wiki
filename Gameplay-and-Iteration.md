@@ -1,9 +1,12 @@
 # Second Iteration (4/20/2026)
 
-[![Watch the video](https://img.youtube.com/vi/UPtHDPRrS0A/0.jpg)](https://www.youtube.com/watch?v=UPtHDPRrS0A)
-
 For this week, I built out the "First Pool" area to get a sense of what the overall scale of the map will be. I also refined the Town Sewer area to address several critiques from the previous round of playtesting.
 
+Watch a video walkthrough here:
+
+[![Watch the video](https://img.youtube.com/vi/UPtHDPRrS0A/0.jpg)](https://www.youtube.com/watch?v=UPtHDPRrS0A)
+
+## Highlights
 <img width="240" height="200" alt="Screenshot 2026-05-04 004658" src="https://github.com/user-attachments/assets/26704440-0687-4c01-b551-52b54e3c2caf" />
 
 The Town Sewer area has been adjusted so:
