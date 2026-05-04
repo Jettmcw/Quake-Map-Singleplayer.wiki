@@ -1,5 +1,21 @@
 This map was made to combine two ideas: a **fantasy, ancient aquatic city**, like Atlantis, and the destruction of a more **modern city and its sewers**. To define and support this theme, research was done into both of these settings, across real-world references and in-game references.
 
+## Wad Research
+
+A crucial part of the research process was to look at wads to determine what would be feasible to implement in game. Here are some nice wad textures I plan on using:
+
+<img width="205" height="235" alt="image" src="https://github.com/user-attachments/assets/165ede4f-4019-4939-aed9-2f067a5e442d" />
+
+Should work for swimmable sewage.
+
+<img width="697" height="242" alt="Screenshot 2026-05-04 022600" src="https://github.com/user-attachments/assets/1bb62d78-4741-4f3e-9b47-cb36d88b4754" />
+
+Pipes and concrete, good for sewer structure.
+
+<img width="1144" height="247" alt="Screenshot 2026-05-04 022609" src="https://github.com/user-attachments/assets/d87fd006-6985-4729-99dd-8f751cf5338d" />
+
+A bunch of intricate and fish-themed decor.
+
 ## Real-World References
 
 <img width="246" height="200" alt="image" src="https://github.com/user-attachments/assets/3935ad65-daa5-415a-80cb-434e97a7a171" />
