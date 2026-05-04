@@ -1,0 +1,2 @@
+# Playtest 2 (4/27/2026)
+This week, three playtesters took a crack at the level and filled out a survey. The results of this form serve to tell me where I need to iterate, and gauge my progress across development. The summary of results can be found [here](https://github.com/user-attachments/files/27378300/Singleplayer.Quake.Map.Survey.2.pdf).
