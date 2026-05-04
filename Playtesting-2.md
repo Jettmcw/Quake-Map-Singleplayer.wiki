@@ -14,5 +14,12 @@ This week, three playtesters took a crack at the level and filled out a survey. 
 - Enemies can target the player prematurely, they may need to be moved back.
 - The "sewer" theme remains communicated incredibly clearly.
 - There were no longer any complaints about maneuvering in the water.
+- The Sewer region still needs its space to be filled out.
+- Some buttons are still difficult for the player to find.
 
 ## Iteration Ideas
+
+To address some of these takeaways, I'll:
+1. Handle the premature enemy issue by teleporting some of them into position when necessary.
+2. Continue adding enemy encounters within the later parts of the Sewers.
+3. During the lighting pass, communicate the location of buttons by having them glow.
